@@ -53,7 +53,7 @@ void main() {
     await tester.pumpWidget(
       RepaintBoundary(
         key: boundaryKey,
-        child: BackyardBaristaApp(
+        child: VelvetKettleApp(
           cityController: cityController,
           judgeService: judgeService,
         ),
