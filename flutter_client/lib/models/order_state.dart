@@ -1,4 +1,4 @@
-import 'package:backyard_barista_cloudrun/models/cafe_review.dart';
+import 'package:velvet_kettle/models/cafe_review.dart';
 
 /// Where the order on the counter stands. An order is idle, with the jury, or served with its review;
 /// no fourth combination can be written.

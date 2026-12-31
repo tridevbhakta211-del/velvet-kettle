@@ -1,5 +1,5 @@
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_controller.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/services/nfc_tag_controller.dart';
 import 'package:flutter/material.dart';
 
 /// Programs blank NTAG stickers for the props on the stage table: pick an ingredient,

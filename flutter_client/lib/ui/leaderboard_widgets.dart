@@ -1,4 +1,4 @@
-import 'package:backyard_barista_cloudrun/services/leaderboard_service.dart';
+import 'package:velvet_kettle/services/leaderboard_service.dart';
 import 'package:flutter/material.dart';
 
 const Color _leaderboardGold = Color(0xFFD4AF37);

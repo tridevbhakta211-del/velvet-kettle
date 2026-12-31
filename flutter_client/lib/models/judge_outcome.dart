@@ -1,4 +1,4 @@
-import 'package:backyard_barista_cloudrun/models/cafe_review.dart';
+import 'package:velvet_kettle/models/cafe_review.dart';
 
 /// Default consecutive rate-limit/timeout failures before tripping the circuit breaker.
 const int defaultCircuitFailureThreshold = 2;

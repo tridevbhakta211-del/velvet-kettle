@@ -1,5 +1,5 @@
-import 'package:backyard_barista_cloudrun/services/nfc_platform_stub.dart'
-    if (dart.library.js_interop) 'package:backyard_barista_cloudrun/services/nfc_platform_web.dart';
+import 'package:velvet_kettle/services/nfc_platform_stub.dart'
+    if (dart.library.js_interop) 'package:velvet_kettle/services/nfc_platform_web.dart';
 
 /// Reads and writes NDEF tags. Web NFC exists only in Chrome on Android, so every other
 /// platform gets [UnsupportedNfcTagPlatform].

@@ -1,4 +1,4 @@
-import 'package:backyard_barista_cloudrun/data/custom_svg_items.dart';
+import 'package:velvet_kettle/data/custom_svg_items.dart';
 import 'package:flutter/foundation.dart';
 
 /// Station category on the 2-player cafe counter.
@@ -24,7 +24,7 @@ enum IngredientCategory {
   String localizedTitle(String languageCode) => languageCode == 'en' ? titleEn : titleTr;
 }
 
-/// Represents a single tap-to-add item on the Backyard Barista counter.
+/// Represents a single tap-to-add item on the Velvet Kettle counter.
 /// Uses one of the 14 pre-generated studio PNGs in `assets/base/` (12 Round-1 base PNGs +
 /// 2 Round-2 custom PNGs) or an on-the-fly Gemini/Antigravity
 /// generated `CustomPaint` vector graphic (`customVectorKind`).

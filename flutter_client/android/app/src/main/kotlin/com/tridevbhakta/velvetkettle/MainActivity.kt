@@ -1,4 +1,4 @@
-package com.example.backyard_barista_cloudrun
+package com.tridevbhakta.velvetkettle
 
 import io.flutter.embedding.android.FlutterActivity
 

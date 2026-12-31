@@ -1,10 +1,10 @@
-import 'package:backyard_barista_cloudrun/config/city_edition_controller.dart';
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
-import 'package:backyard_barista_cloudrun/services/cafe_judge_service.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_controller.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_payload.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_platform.dart';
-import 'package:backyard_barista_cloudrun/ui/cafe_counter_screen.dart';
+import 'package:velvet_kettle/config/city_edition_controller.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/services/cafe_judge_service.dart';
+import 'package:velvet_kettle/services/nfc_tag_controller.dart';
+import 'package:velvet_kettle/services/nfc_tag_payload.dart';
+import 'package:velvet_kettle/services/nfc_tag_platform.dart';
+import 'package:velvet_kettle/ui/cafe_counter_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 

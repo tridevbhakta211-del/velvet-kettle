@@ -1,4 +1,4 @@
-import 'package:backyard_barista_cloudrun/config/city_edition_controller.dart';
+import 'package:velvet_kettle/config/city_edition_controller.dart';
 import 'package:flutter/foundation.dart';
 
 /// Portrait asset paths. Customers share the bundled cafe faces; the crew and the lane runner use their

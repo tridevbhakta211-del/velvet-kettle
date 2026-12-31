@@ -1,8 +1,8 @@
 import 'dart:math' as math;
 
-import 'package:backyard_barista_cloudrun/config/city_edition_controller.dart';
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
-import 'package:backyard_barista_cloudrun/models/cafe_review.dart';
+import 'package:velvet_kettle/config/city_edition_controller.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/models/cafe_review.dart';
 import 'package:flame/events.dart';
 import 'package:flame/game.dart';
 import 'package:flutter/material.dart';

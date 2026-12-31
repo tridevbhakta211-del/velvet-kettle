@@ -43,7 +43,7 @@ Future<void> main(List<String> arguments) async {
 
   stdout
     ..writeln('====================================================================')
-    ..writeln('Backyard Barista on Cloud Run · Gercek Rakamlar Benchmark Harness')
+    ..writeln('Velvet Kettle on Cloud Run · Gercek Rakamlar Benchmark Harness')
     ..writeln('Target Cloud Run URL : $cloudRunUrl')
     ..writeln('Iterations           : $iterationCount (+ $_warmUpRequestCount warm-up)')
     ..writeln('Gemini Model         : $geminiModel')

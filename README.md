@@ -1,4 +1,4 @@
-# Backyard Barista on Cloud Run: Tatlı mı Tuzlu mu? ☕🥐🧂☁️
+# Velvet Kettle
 
 [![Cloud Run Live](https://img.shields.io/badge/Cloud_Run_Live-europe--west3-4285F4?logo=googlecloud&logoColor=white)](https://backyard-barista-389486729482.europe-west3.run.app)
 [![Flutter & Deck CI](https://github.com/esrakadah/devfest-2026-backyard-barista-cloudrun/actions/workflows/ci.yml/badge.svg)](https://github.com/esrakadah/devfest-2026-backyard-barista-cloudrun/actions/workflows/ci.yml)

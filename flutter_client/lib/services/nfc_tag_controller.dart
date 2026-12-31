@@ -1,6 +1,6 @@
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_payload.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_platform.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/services/nfc_tag_payload.dart';
+import 'package:velvet_kettle/services/nfc_tag_platform.dart';
 import 'package:flutter/foundation.dart';
 
 /// A tag held against the phone fires several reads in a row; ignore repeats inside this window.

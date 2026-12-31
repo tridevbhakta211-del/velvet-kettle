@@ -1,6 +1,6 @@
 import 'dart:async';
 
-import 'package:backyard_barista_cloudrun/services/hall_board_controller.dart';
+import 'package:velvet_kettle/services/hall_board_controller.dart';
 import 'package:flutter/material.dart';
 
 const Color _pageBackground = Color(0xFF0E131F);

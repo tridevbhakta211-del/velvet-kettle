@@ -1,23 +1,23 @@
 import 'dart:async';
 import 'dart:math' as math;
 
-import 'package:backyard_barista_cloudrun/config/city_edition_controller.dart';
-import 'package:backyard_barista_cloudrun/data/custom_svg_items.dart';
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
-import 'package:backyard_barista_cloudrun/models/cafe_review.dart';
-import 'package:backyard_barista_cloudrun/models/customer_order_ticket.dart';
-import 'package:backyard_barista_cloudrun/models/order_state.dart';
-import 'package:backyard_barista_cloudrun/services/browser_tab_stub.dart'
-    if (dart.library.js_interop) 'package:backyard_barista_cloudrun/services/browser_tab_web.dart';
-import 'package:backyard_barista_cloudrun/services/cafe_judge_service.dart';
-import 'package:backyard_barista_cloudrun/services/cafe_sound_controller.dart';
-import 'package:backyard_barista_cloudrun/services/leaderboard_service.dart';
-import 'package:backyard_barista_cloudrun/services/nfc_tag_controller.dart';
-import 'package:backyard_barista_cloudrun/ui/barista_flame_game.dart';
-import 'package:backyard_barista_cloudrun/ui/cafe_character_animations.dart';
-import 'package:backyard_barista_cloudrun/ui/city_settings_drawer.dart';
-import 'package:backyard_barista_cloudrun/ui/leaderboard_widgets.dart';
-import 'package:backyard_barista_cloudrun/ui/nfc_tag_writer_sheet.dart';
+import 'package:velvet_kettle/config/city_edition_controller.dart';
+import 'package:velvet_kettle/data/custom_svg_items.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/models/cafe_review.dart';
+import 'package:velvet_kettle/models/customer_order_ticket.dart';
+import 'package:velvet_kettle/models/order_state.dart';
+import 'package:velvet_kettle/services/browser_tab_stub.dart'
+    if (dart.library.js_interop) 'package:velvet_kettle/services/browser_tab_web.dart';
+import 'package:velvet_kettle/services/cafe_judge_service.dart';
+import 'package:velvet_kettle/services/cafe_sound_controller.dart';
+import 'package:velvet_kettle/services/leaderboard_service.dart';
+import 'package:velvet_kettle/services/nfc_tag_controller.dart';
+import 'package:velvet_kettle/ui/barista_flame_game.dart';
+import 'package:velvet_kettle/ui/cafe_character_animations.dart';
+import 'package:velvet_kettle/ui/city_settings_drawer.dart';
+import 'package:velvet_kettle/ui/leaderboard_widgets.dart';
+import 'package:velvet_kettle/ui/nfc_tag_writer_sheet.dart';
 import 'package:flame/game.dart';
 import 'package:flutter/material.dart';
 import 'package:lottie/lottie.dart';
@@ -500,7 +500,7 @@ class _CafeCounterScreenState extends State<CafeCounterScreen> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
                 const Text(
-                  'Backyard Barista on Cloud Run',
+                  'Velvet Kettle on Cloud Run',
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: TextStyle(

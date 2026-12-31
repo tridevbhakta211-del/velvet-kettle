@@ -1,10 +1,10 @@
 import 'dart:async';
 
-import 'package:backyard_barista_cloudrun/services/sound_player_stub.dart'
-    if (dart.library.js_interop) 'package:backyard_barista_cloudrun/services/sound_player_web.dart'
-    if (dart.library.io) 'package:backyard_barista_cloudrun/services/sound_player_io.dart';
+import 'package:velvet_kettle/services/sound_player_stub.dart'
+    if (dart.library.js_interop) 'package:velvet_kettle/services/sound_player_web.dart'
+    if (dart.library.io) 'package:velvet_kettle/services/sound_player_io.dart';
 
-/// Distinct arcade cafe sound effect cues played during the Backyard Barista loop
+/// Distinct arcade cafe sound effect cues played during the Velvet Kettle loop
 /// via Web Audio API procedural synthesis and bundled `.wav` assets.
 enum CafeSoundCue {
   tapPop('assets/audio/tap_pop.wav', 'Tap Pop'),

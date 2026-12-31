@@ -1,7 +1,7 @@
 import 'dart:js_interop';
 import 'dart:js_interop_unsafe';
 
-import 'package:backyard_barista_cloudrun/services/nfc_tag_platform.dart';
+import 'package:velvet_kettle/services/nfc_tag_platform.dart';
 import 'package:web/web.dart' as web;
 
 /// package:web has no Web NFC bindings yet, so these mirror the W3C Web NFC spec

@@ -1,4 +1,4 @@
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
 
 /// Query parameter that carries the ingredient id inside an NFC tag URL record.
 const String nfcTagIngredientQueryKey = 'tap';

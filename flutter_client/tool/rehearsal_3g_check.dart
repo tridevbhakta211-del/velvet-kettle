@@ -57,7 +57,7 @@ const List<String> _supportedCities = <String>[
 Future<void> main() async {
   stdout
     ..writeln('======================================================================')
-    ..writeln('Backyard Barista on Cloud Run · Section 4.6 3G & Chaos Rehearsal Suite')
+    ..writeln('Velvet Kettle on Cloud Run · Section 4.6 3G & Chaos Rehearsal Suite')
     ..writeln('Profile: Slow 3G (${_slow3gDownlinkBitsPerSecond ~/ 1000} Kbps Down / '
         '${_slow3gUplinkBitsPerSecond ~/ 1000} Kbps Up / ${_slow3gRoundTripMilliseconds}ms RTT)')
     ..writeln('======================================================================\n');

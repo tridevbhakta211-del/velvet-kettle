@@ -1,11 +1,11 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:backyard_barista_cloudrun/config/city_edition_controller.dart';
-import 'package:backyard_barista_cloudrun/data/ingredients_catalog.dart';
-import 'package:backyard_barista_cloudrun/models/cafe_review.dart';
-import 'package:backyard_barista_cloudrun/models/judge_outcome.dart';
-import 'package:backyard_barista_cloudrun/services/cafe_judge_service.dart';
+import 'package:velvet_kettle/config/city_edition_controller.dart';
+import 'package:velvet_kettle/data/ingredients_catalog.dart';
+import 'package:velvet_kettle/models/cafe_review.dart';
+import 'package:velvet_kettle/models/judge_outcome.dart';
+import 'package:velvet_kettle/services/cafe_judge_service.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
