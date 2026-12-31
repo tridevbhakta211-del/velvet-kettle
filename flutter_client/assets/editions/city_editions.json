@@ -1,0 +1,77 @@
+{
+  "defaultCityId": "gaziantep",
+  "editions": {
+    "berlin": {
+      "id": "berlin",
+      "cityName": "Berlin",
+      "flagEmoji": "🇩🇪",
+      "eventTitle": "DevFest Berlin 2026 Edition",
+      "cafeSubtitle": "Kreuzberg Späti & Kiez Roasters",
+      "defaultLanguage": "en",
+      "signatureSpecialty": "Berliner Pfannkuchen & Späti Club-Mate",
+      "saltPrankRoast": "Das ist Salz, kein Zucker! Tougher than the Berghain bouncer: 1 Star!",
+      "chiliPrankRoast": "Curry-Chili in my cappuccino?! Not even at Kotti at 4 AM: 1 Star!",
+      "sweetCompliment": "Wunderbar! Crispy pastry, silky crema, and real sugar: 5 Stars in Berlin!"
+    },
+    "gaziantep": {
+      "id": "gaziantep",
+      "cityName": "Gaziantep",
+      "flagEmoji": "🇹🇷",
+      "eventTitle": "DevFest Gaziantep 2026 Edition",
+      "cafeSubtitle": "Şehitkamil Baklava & Menengiç Kahve Evi",
+      "defaultLanguage": "tr",
+      "signatureSpecialty": "Fıstıklı Baklava & Menengiç Kahvesi",
+      "saltPrankRoast": "Baklavaya ve kahveye tuz atanı Şehitkamil'de bir daha kapıdan sokmazlar! 1 Yıldız!",
+      "chiliPrankRoast": "Tatlı tabağına acı sos ve isot basmışsın, ağzımızdan ateş çıkıyor! 1 Yıldız!",
+      "sweetCompliment": "Ellerine sağlık usta! Fıstığı bol, şerbeti tam kıvamında, 5 Yıldız!"
+    },
+    "adana": {
+      "id": "adana",
+      "cityName": "Adana",
+      "flagEmoji": "🇹🇷",
+      "eventTitle": "DevFest Adana 2026 Edition",
+      "cafeSubtitle": "Gar Kahvesi & Bici Bici Durağı",
+      "defaultLanguage": "tr",
+      "signatureSpecialty": "Bici Bici & Gar Kahvesi",
+      "saltPrankRoast": "Şalgam suyu mu sandın bunu? Tatlıya tuz basmışsın, 1 Yıldız!",
+      "chiliPrankRoast": "Adana sıcağı yetmedi bir de kahveye acı sos dökmüşsün, 1 Yıldız!",
+      "sweetCompliment": "Buz gibi ferah, tam Adana usulü tatlı keyfi, 5 Yıldız!"
+    },
+    "istanbul": {
+      "id": "istanbul",
+      "cityName": "Istanbul",
+      "flagEmoji": "🇹🇷",
+      "eventTitle": "DevFest Istanbul 2026 Edition",
+      "cafeSubtitle": "Galata & Vapur Kafe",
+      "defaultLanguage": "tr",
+      "signatureSpecialty": "Galata San Sebastian & Vapur Çayı",
+      "saltPrankRoast": "Galata Kulesi'nde turist kazıklar gibi kahveye tuz basmışsınız, 1 Yıldız!",
+      "chiliPrankRoast": "San Sebastian'ın üstüne çilek sosu diye acı sos dökmüşsünüz, martılar bile yemez! 1 Yıldız!",
+      "sweetCompliment": "Boğaz havasında bundan güzel kahve ve tatlı ikilisi olamaz, 5 Yıldız!"
+    },
+    "konya": {
+      "id": "konya",
+      "cityName": "Konya",
+      "flagEmoji": "🇹🇷",
+      "eventTitle": "DevFest Konya 2026 Edition",
+      "cafeSubtitle": "Alaaddin Kahve & Tatlı Durağı",
+      "defaultLanguage": "tr",
+      "signatureSpecialty": "Fıstıklı Baklava & Espresso",
+      "saltPrankRoast": "Baklavaya şeker yerine tuz atılır mı? Alaaddin Tepesi'nde misafire böyle ikram olmaz! 1 Yıldız!",
+      "chiliPrankRoast": "Tatlı tabağına acı sos dökmüşsün, Mevlana şekeri beklerken ağzımız yandı! 1 Yıldız!",
+      "sweetCompliment": "Ellerine sağlık! Alaaddin'e karşı bundan güzel kahve ve tatlı ikilisi olmaz, 5 Yıldız!"
+    },
+    "izmir": {
+      "id": "izmir",
+      "cityName": "İzmir",
+      "flagEmoji": "🇹🇷",
+      "eventTitle": "DevFest İzmir 2026 Edition",
+      "cafeSubtitle": "Kordon Kahve & Tatlı Durağı",
+      "defaultLanguage": "tr",
+      "signatureSpecialty": "İzmir Bomba & Çift Shot Espresso",
+      "saltPrankRoast": "İzmir Bomba'ya şeker yerine tuz atılır mı? Kordon'da deniz tuzlu, tatlı tuzlu olmaz! 1 Yıldız!",
+      "chiliPrankRoast": "Saat Kulesi'nin dibinde tatlı tabağına acı sos mu dökülür? Ağzımız yandı, 1 Yıldız!",
+      "sweetCompliment": "Ellerine sağlık! Kordon'da gün batımına karşı bundan güzel kahve ve tatlı ikilisi olmaz, 5 Yıldız!"
+    }
+  }
+}
