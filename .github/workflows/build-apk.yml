@@ -1,0 +1,39 @@
+name: Build Velvet Kettle APK
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: "temurin"
+          java-version: "17"
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: "stable"
+          cache: true
+
+      - name: Get dependencies
+        working-directory: flutter_client
+        run: flutter pub get
+
+      - name: Build Android APK (Offline Mode)
+        working-directory: flutter_client
+        run: flutter build apk --release --dart-define=OFFLINE_MODE=true
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: velvet-kettle-apk
+          path: flutter_client/build/app/outputs/flutter-apk/app-release.apk
