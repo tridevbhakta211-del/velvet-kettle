@@ -50,7 +50,7 @@ class CityEditionConfig {
       cityName: (jsonMap['cityName'] as String?) ?? editionId.code,
       flagEmoji: (jsonMap['flagEmoji'] as String?) ?? '🇹🇷',
       eventTitle: (jsonMap['eventTitle'] as String?) ?? 'DevFest 2026 Edition',
-      cafeSubtitle: (jsonMap['cafeSubtitle'] as String?) ?? 'Velvet Kettle on Cloud Run',
+      cafeSubtitle: (jsonMap['cafeSubtitle'] as String?) ?? 'Velvet Kettle',
       defaultLanguage: (jsonMap['defaultLanguage'] as String?) ?? 'tr',
       signatureSpecialty: (jsonMap['signatureSpecialty'] as String?) ?? 'Baklava & Espresso',
       saltPrankRoast: (jsonMap['saltPrankRoast'] as String?) ?? 'Salt in a sweet order?! 1 Star!',

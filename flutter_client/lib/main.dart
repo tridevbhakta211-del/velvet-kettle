@@ -85,7 +85,7 @@ Future<void> main() async {
   final fallbackGameUrl = LeaderboardService.buildGameTabUri(Uri.base, eventId: eventId).toString();
 
   runApp(
-    BackyardBaristaApp(
+    VelvetKettleApp(
       cityController: cityController,
       judgeService: judgeService,
       leaderboardService: isLeaderboardTab ? null : _buildLeaderboardService(),
@@ -95,8 +95,8 @@ Future<void> main() async {
   );
 }
 
-class BackyardBaristaApp extends StatelessWidget {
-  const BackyardBaristaApp({
+class VelvetKettleApp extends StatelessWidget {
+  const VelvetKettleApp({
     required this.cityController,
     required this.judgeService,
     this.leaderboardService,
@@ -141,7 +141,7 @@ class BackyardBaristaApp extends StatelessWidget {
     final activeBoardController = hallBoardController;
 
     return MaterialApp(
-      title: 'Velvet Kettle on Cloud Run',
+      title: 'Velvet Kettle',
       debugShowCheckedModeBanner: false,
       theme: baseTheme.copyWith(
         textTheme: baseTheme.textTheme.apply(

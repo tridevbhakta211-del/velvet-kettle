@@ -21,7 +21,7 @@ void main() {
     await tester.binding.setSurfaceSize(const Size(1280, 1200));
     addTearDown(() => tester.binding.setSurfaceSize(null));
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: CityEditionController(remoteConfigCityCode: 'gaziantep'),
         judgeService: CafeJudgeService(
           clock: fixedClock,

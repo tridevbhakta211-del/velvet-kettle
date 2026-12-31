@@ -37,13 +37,13 @@ class _FakeNfcTagPlatform extends NfcTagPlatform {
 
 void main() {
   final saltShaker = IngredientsCatalog.findById('salt_shaker')!;
-  final liveGameUri = Uri.parse('https://backyard-barista-389486729482.europe-west3.run.app/?city=adana');
+  final liveGameUri = Uri.parse('https://velvet-kettle.app/?city=adana');
 
   group('NFC tag payload', () {
     test('tag URL keeps the game origin and carries only the ingredient id', () {
       expect(
         nfcTagUrlForIngredient(saltShaker, appBaseUri: liveGameUri),
-        'https://backyard-barista-389486729482.europe-west3.run.app/?tap=salt_shaker',
+        'https://velvet-kettle.app/?tap=salt_shaker',
       );
     });
 

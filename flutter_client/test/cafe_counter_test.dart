@@ -47,7 +47,7 @@ void main() {
       );
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: cityController,
           judgeService: judgeService,
         ),
@@ -145,7 +145,7 @@ void main() {
     );
 
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: cityController,
         judgeService: judgeService,
       ),
@@ -167,7 +167,7 @@ void main() {
   test('a ?remote_city=konya URL selects the Konya edition through Priority 2', () async {
     final controller = CityEditionController(remoteConfigCityCode: 'gaziantep');
     await controller.loadBundledEditions();
-    controller.syncRemoteConfigFromUri(uri: Uri.parse('https://backyard-barista.run.app/?remote_city=konya'));
+    controller.syncRemoteConfigFromUri(uri: Uri.parse('https://velvet-kettle.app/?remote_city=konya'));
 
     expect(controller.activeCityId, CityEditionId.konya);
     expect(controller.activeSourceLayer, CityConfigSourceLayer.firebaseRemoteConfig);
@@ -179,7 +179,7 @@ void main() {
   test('a ?remote_city=izmir URL selects the İzmir edition through Priority 2', () async {
     final controller = CityEditionController(remoteConfigCityCode: 'gaziantep');
     await controller.loadBundledEditions();
-    controller.syncRemoteConfigFromUri(uri: Uri.parse('https://backyard-barista.run.app/?remote_city=izmir'));
+    controller.syncRemoteConfigFromUri(uri: Uri.parse('https://velvet-kettle.app/?remote_city=izmir'));
 
     expect(controller.activeCityId, CityEditionId.izmir);
     expect(controller.activeSourceLayer, CityConfigSourceLayer.firebaseRemoteConfig);
@@ -200,7 +200,7 @@ void main() {
     final cityController = CityEditionController(remoteConfigCityCode: 'izmir');
     final judgeService = CafeJudgeService(clock: fixedClock, forceOfflineMode: true);
 
-    await tester.pumpWidget(BackyardBaristaApp(cityController: cityController, judgeService: judgeService));
+    await tester.pumpWidget(VelvetKettleApp(cityController: cityController, judgeService: judgeService));
 
     expect(find.byKey(const Key('ingredient_card_izmir_bomba')), findsOneWidget);
     expect(find.textContaining('İzmir Bomba'), findsWidgets);
@@ -219,7 +219,7 @@ void main() {
     );
 
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: cityController,
         judgeService: judgeService,
       ),
@@ -251,7 +251,7 @@ void main() {
     );
 
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: cityController,
         judgeService: judgeService,
       ),
@@ -286,7 +286,7 @@ void main() {
     );
 
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: cityController,
         judgeService: judgeService,
       ),
@@ -321,7 +321,7 @@ void main() {
     });
 
     final cityController = CityEditionController(remoteConfigCityCode: 'gaziantep')
-      ..syncRemoteConfigFromUri(uri: Uri.parse('https://backyard-barista.run.app/?remote_city=adana'));
+      ..syncRemoteConfigFromUri(uri: Uri.parse('https://velvet-kettle.app/?remote_city=adana'));
     expect(cityController.activeCityId, CityEditionId.adana);
     expect(cityController.activeSourceLayer, CityConfigSourceLayer.firebaseRemoteConfig);
 
@@ -343,7 +343,7 @@ void main() {
     expect(review.source, JudgeSource.offlineBundle);
 
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: cityController,
         judgeService: judgeService,
       ),
@@ -374,7 +374,7 @@ void main() {
       );
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: cityController,
           judgeService: judgeService,
         ),
@@ -439,7 +439,7 @@ void main() {
       );
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: cityController,
           judgeService: judgeService,
         ),
@@ -499,7 +499,7 @@ void main() {
       );
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: cityController,
           judgeService: judgeService,
         ),
@@ -539,7 +539,7 @@ void main() {
     );
 
     await tester.pumpWidget(
-      BackyardBaristaApp(
+      VelvetKettleApp(
         cityController: CityEditionController(remoteConfigCityCode: 'gaziantep'),
         judgeService: judgeService,
       ),

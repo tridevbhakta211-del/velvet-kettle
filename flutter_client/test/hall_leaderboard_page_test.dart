@@ -25,7 +25,7 @@ void main() {
   }) {
     return <String, Object?>{
       'document': <String, Object?>{
-        'name': 'projects/devfest-backyard-barista-2026/databases/(default)/documents/events/konya-2026/players/$id',
+        'name': 'projects/velvet-kettle-offline/databases/(default)/documents/events/konya-2026/players/$id',
         'fields': <String, Object?>{
           'name': <String, Object?>{'stringValue': name},
           'score': <String, Object?>{'integerValue': '$score'},
@@ -38,7 +38,7 @@ void main() {
 
   group('Leaderboard tab URL routing', () {
     test('buildLeaderboardTabUri and buildGameTabUri round-trip query parameters cleanly', () {
-      final gameUri = Uri.parse('https://backyard-barista.run.app/?remote_city=konya&board=prova');
+      final gameUri = Uri.parse('https://velvet-kettle.app/?remote_city=konya&board=prova');
       final boardUri = LeaderboardService.buildLeaderboardTabUri(gameUri, eventId: 'prova');
 
       expect(LeaderboardService.isLeaderboardPageUri(gameUri), isFalse);
@@ -72,7 +72,7 @@ void main() {
 
       Uri? openedUri;
       final leaderboardService = LeaderboardService(
-        projectId: 'devfest-backyard-barista-2026',
+        projectId: 'velvet-kettle-offline',
         eventId: 'prova',
         playerId: 'AbCdEfGhIjKlMnOpQrSt',
         httpClient: MockClient((_) async => http.Response('{}', 200)),
@@ -81,7 +81,7 @@ void main() {
       addTearDown(leaderboardService.dispose);
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: CityEditionController(remoteConfigCityCode: 'konya'),
           judgeService: CafeJudgeService(
             clock: fixedClock,
@@ -112,9 +112,9 @@ void main() {
 
       var didReturnToGame = false;
       final controller = HallBoardController(
-        projectId: 'devfest-backyard-barista-2026',
+        projectId: 'velvet-kettle-offline',
         eventId: 'konya-2026',
-        apiOrigin: Uri.parse('https://backyard-barista.run.app'),
+        apiOrigin: Uri.parse('https://velvet-kettle.app'),
         enablePolling: false,
         httpClient: MockClient((request) async {
           if (request.url.path == '/api/leaderboard/state') {
@@ -154,7 +154,7 @@ void main() {
       addTearDown(controller.dispose);
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: CityEditionController(remoteConfigCityCode: 'konya'),
           judgeService: CafeJudgeService(clock: fixedClock),
           hallBoardController: controller,
@@ -200,9 +200,9 @@ void main() {
       ];
 
       final controller = HallBoardController(
-        projectId: 'devfest-backyard-barista-2026',
+        projectId: 'velvet-kettle-offline',
         eventId: 'konya-2026',
-        apiOrigin: Uri.parse('https://backyard-barista.run.app'),
+        apiOrigin: Uri.parse('https://velvet-kettle.app'),
         enablePolling: false,
         httpClient: MockClient((request) async {
           if (request.url.path == '/api/leaderboard/state') {
@@ -268,7 +268,7 @@ void main() {
       addTearDown(controller.dispose);
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: CityEditionController(remoteConfigCityCode: 'konya'),
           judgeService: CafeJudgeService(clock: fixedClock),
           hallBoardController: controller,
@@ -336,7 +336,7 @@ void main() {
       ).toJsonString();
 
       final leaderboardService = LeaderboardService(
-        projectId: 'devfest-backyard-barista-2026',
+        projectId: 'velvet-kettle-offline',
         eventId: 'konya-2026',
         playerId: 'AbCdEfGhIjKlMnOpQrSt',
         httpClient: MockClient((_) async => http.Response('{}', 200)),
@@ -346,7 +346,7 @@ void main() {
       addTearDown(leaderboardService.dispose);
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: CityEditionController(remoteConfigCityCode: 'konya'),
           judgeService: CafeJudgeService(clock: () => currentTime, forceOfflineMode: true),
           leaderboardService: leaderboardService,
@@ -369,7 +369,7 @@ void main() {
       addTearDown(() => tester.binding.setSurfaceSize(null));
 
       final leaderboardService = LeaderboardService(
-        projectId: 'devfest-backyard-barista-2026',
+        projectId: 'velvet-kettle-offline',
         eventId: 'konya-2026',
         playerId: 'AbCdEfGhIjKlMnOpQrSt',
         httpClient: MockClient((_) async => http.Response('{}', 200)),
@@ -379,7 +379,7 @@ void main() {
       addTearDown(leaderboardService.dispose);
 
       await tester.pumpWidget(
-        BackyardBaristaApp(
+        VelvetKettleApp(
           cityController: CityEditionController(remoteConfigCityCode: 'konya'),
           judgeService: CafeJudgeService(clock: fixedClock, forceOfflineMode: true),
           leaderboardService: leaderboardService,
@@ -397,7 +397,7 @@ void main() {
 
     test('reconciles a restored session to ready (0 pts) while keeping the name when the board was reset', () async {
       final leaderboardService = LeaderboardService(
-        projectId: 'devfest-backyard-barista-2026',
+        projectId: 'velvet-kettle-offline',
         eventId: 'konya-2026',
         playerId: 'AbCdEfGhIjKlMnOpQrSt',
         httpClient: MockClient((_) async => http.Response('Not Found', 404)),
